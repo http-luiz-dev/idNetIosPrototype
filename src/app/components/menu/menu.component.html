@@ -1,0 +1,113 @@
+<section>
+  <div class="menu-header mx-2 p-6 flex justify-between items-center">
+    <div class="title">
+      <h1 class="font-bold mb-0">Olá Admin</h1>
+      <p style="font-size: 10px">Seja bem vindo</p>
+    </div>
+    <div class="avatar-img">
+      <i-lucide
+        [img]="icons.circleUserRound"
+        class="my-icon text-center"
+        size="40"
+      ></i-lucide>
+    </div>
+  </div>
+  <div class="border-t border-gray-300 my-2 mx-4"></div>
+
+  <div class="menu-content">
+    <div class="flex items-center justify-center p-6">
+      <div
+        class="menu-items grid grid-cols-3 md:grid-cols-4 gap-6 max-w-4xl w-full"
+      >
+        <!-- Item 1 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+        >
+          <span class="text-3xl mb-2">
+            <i-lucide
+              [img]="icons.search"
+              class="my-icon text-center"
+              size="20"
+            ></i-lucide>
+          </span>
+          <p class="font-semibold text-center" style="font-size: 15px">
+            Pesquisa Biográfica
+          </p>
+        </div>
+
+        <!-- Item 2 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+        >
+          <span class="text-3xl mb-2">
+            <i-lucide
+              [img]="icons.figerPrint"
+              class="my-icon text-center"
+              size="20"
+            ></i-lucide>
+          </span>
+          <p class="font-semibold text-center">Pesquisa Digital</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+        >
+          <span class="text-3xl mb-2">
+            <i-lucide
+              [img]="icons.circleUser"
+              class="my-icon text-center"
+              size="20"
+            ></i-lucide>
+          </span>
+          <p class="font-semibold text-center">Pesquisa Facial</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+          [routerLink]="['result-seatch']"
+        >
+          <span class="text-3xl mb-2">
+            <i-lucide
+              [img]="icons.list"
+              class="my-icon text-center"
+              size="20"
+            ></i-lucide>
+          </span>
+          <p class="font-semibold text-center">Resultados</p>
+        </div>
+
+        <!-- Item 5 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+        >
+          <span class="text-3xl mb-2"
+            ><i-lucide
+              [img]="icons.qrCode"
+              class="my-icon text-center"
+              size="20"
+            ></i-lucide
+          ></span>
+          <p class="font-semibold text-center">QRCode</p>
+        </div>
+
+        <!-- Item 6 -->
+        <div
+          class="bg-white rounded-2xl shadow-lg p-6 flex flex-col items-center justify-center hover:bg-gradient-to-br hover:from-blue-500 hover:to-indigo-600 hover:text-white transition"
+        >
+          <span class="text-3xl mb-2"
+            ><i-lucide
+              [img]="icons.logout"
+              class="my-icon text-center text-red-500"
+              size="20"
+            ></i-lucide
+          ></span>
+          <p class="font-semibold text-center">Sair</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<app-footer></app-footer>

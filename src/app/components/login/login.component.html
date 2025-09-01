@@ -1,0 +1,68 @@
+<section class="body">
+  <div class="mx-auto flex min-h-screen items-center justify-center p-4 form">
+    <img src="../../../assets/logo.png" alt="" class="logo">
+    <!-- Card -->
+    <section class="w-full max-w-md rounded-2xl bg-white/80 p-6 shadow-soft backdrop-blur-md ring-1 ring-black/5 md:p-8">
+      <!-- Header -->
+      <header class="mb-6 text-center">
+        <h1 class="text-2xl font-semibold tracking-tight text-slate-900">Login</h1>
+        <p class="mt-1 text-sm text-slate-500">Preencha os dados abaixo para entrar</p>
+      </header>
+
+      <!-- Form -->
+      <form id="signup-form" class="space-y-4" novalidate>
+        <!-- Nome -->
+        <div>
+          <label for="name" class="mb-1 block text-sm font-medium text-slate-700">Nome de usuário</label>
+          <div class="relative">
+            <span class="pointer-events-none absolute inset-y-0 left-3 inline-flex items-center">
+              <!-- User icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 text-slate-400">
+                <path d="M12 12c2.761 0 5-2.239 5-5s-2.239-5-5-5-5 2.239-5 5 2.239 5 5 5zm0 2c-4.418 0-8 2.239-8 5v1a1 1 0 001 1h14a1 1 0 001-1v-1c0-2.761-3.582-5-8-5z"/>
+              </svg>
+            </span>
+            <input id="name" name="name" type="text" required placeholder="usuário"
+                   class="w-full rounded-xl border border-slate-300 bg-white/70 px-4 py-3 pl-10 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-200" />
+          </div>
+          <p class="mt-1 hidden text-xs text-rose-600" data-error-for="name">Informe seu nome.</p>
+        </div>
+
+      
+
+        <!-- Senha -->
+        <div>
+          <label for="password" class="mb-1 block text-sm font-medium text-slate-700">Senha</label>
+          <div class="relative">
+            <span class="pointer-events-none absolute inset-y-0 left-3 inline-flex items-center">
+              <!-- Lock icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5 text-slate-400">
+                <path d="M17 9V7a5 5 0 10-10 0v2H5a1 1 0 00-1 1v10a1 1 0 001 1h14a1 1 0 001-1V10a1 1 0 00-1-1h-2zm-8 0V7a3 3 0 116 0v2H9z"/>
+              </svg>
+            </span>
+            <input id="password" name="password" type="password" minlength="6" required placeholder="••••••••"
+                   class="w-full rounded-xl border border-slate-300 bg-white/70 px-4 py-3 pl-10 text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-sky-500 focus:ring-4 focus:ring-sky-200" />
+          </div>
+          <p class="mt-1 hidden text-xs text-rose-600" data-error-for="password">Mínimo de 6 caracteres.</p>
+        </div>
+
+        <!-- Extras -->
+        <div class="flex items-center justify-between">
+          <label class="inline-flex items-center gap-2 text-sm text-slate-600">
+            <input type="checkbox" class="h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-400" />
+            <span>Lembrar de mim</span>
+          </label>
+          <a href="#" class="text-sm font-medium text-sky-700 hover:text-sky-800">Esqueci minha senha</a>
+        </div>
+
+        <!-- Botão -->
+        <button type="submit" [routerLink]="['pin']"
+                class="mt-2 w-full rounded-xl bg-sky-600 px-4 py-3 font-medium text-white shadow-lg shadow-sky-600/30 transition hover:bg-sky-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:translate-y-px">
+          Login
+        </button>
+
+        <p class="text-center text-xs text-slate-500">Ao continuar, você aceita nossos <a href="#" class="font-medium text-sky-700 hover:text-sky-800">Termos</a> e <a href="#" class="font-medium text-sky-700 hover:text-sky-800">Privacidade</a>.</p>
+      </form>
+    </section>
+  </div>
+    
+</section>
